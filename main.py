@@ -10,7 +10,7 @@ Use only cosmetic-grade materials within supplier/IFRA-safe limits; read every l
 1) Weigh the oils into a clean glass bottle on a 0.01 g scale; swirl to blend.
 2) Add the alcohol, cap tightly, shake 1 minute, and label with the date.
 3) Macerate 3-4 weeks in a dark cupboard: shake daily in week 1, then weekly. Rest 48 hours before use; it deepens as it cures.
-Safety: patch-test one spray inside the elbow and wait 24 hours; stop if red or itchy. Avoid eyes and broken, irritated or sunburnt skin. Flammable: keep from flames, heat and children; never ingest. Almond, coffee and floral materials may trigger allergies."""
+Safety: spray lightly; patch-test one spray inside the elbow and wait 24 hours; stop if red or itchy. Avoid eyes and broken, irritated or sunburnt skin. Flammable: keep from flames, heat and children; never ingest. Almond, coffee and floral materials may trigger allergies."""
 CAP = 1000
 NOTES = ("almond", "coffee", "tuberose", "jasmine sambac", "tonka", "cacao", "vanilla")
 
